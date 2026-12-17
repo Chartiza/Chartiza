@@ -8,6 +8,9 @@ From sequences to knowledge: challenges and opportunities of genome-resolved met
 
 Defended: August 24, 2006
 
+### My paper radar
+I created a Paper radar in order to get everyday message about new paper published by pinned author, my area of interest and my pinned journals. Here is a link where you can download it. 
+
 ### Projects
 | Title | Status | Repository |  
 |----------|----------|----------|
@@ -21,10 +24,3 @@ You can find my Posters and selected Presentations [here](https://github.com/Cha
 ### Teaching (in Ukrainian)
 My course for “Biological Data Science” Summer School Ukraine 2024 can be found [here](https://github.com/Chartiza/UBDS-3_2024).
 
-### Art
-I like drawing. My microbiome cartoons can be found [here](https://github.com/Chartiza/Cartoons).
-
-<!---
-Chartiza/Chartiza is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
