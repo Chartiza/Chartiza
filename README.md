@@ -14,8 +14,7 @@ I created Paper Radar to receive **daily** updates on newly published research p
 - journals I’m interested in, and
 - topics relevant to my research.
 
-You can download it, customize it to your interests, and set up your own daily research updates here:
-[Paper Radar folder](https://github.com/Chartiza/Paper-radar)
+You can download it, customize it to your interests, and set up your own daily research updates [here](https://github.com/Chartiza/Paper-radar)
 
 ### Projects
 | Title | Status | Repository |  
