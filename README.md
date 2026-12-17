@@ -9,7 +9,13 @@ From sequences to knowledge: challenges and opportunities of genome-resolved met
 Defended: August 24, 2006
 
 ### My paper radar
-I created a Paper radar in order to get everyday message about new paper published by pinned author, my area of interest and my pinned journals. Here is a link where you can download it. 
+I created Paper Radar to receive **daily** updates on newly published research papers from 
+- authors I follow,
+- journals I’m interested in, and
+- topics relevant to my research.
+
+You can download it, customize it to your interests, and set up your own daily research updates here:
+[Paper Radar folder](https://github.com/Chartiza/Paper-radar)
 
 ### Projects
 | Title | Status | Repository |  
